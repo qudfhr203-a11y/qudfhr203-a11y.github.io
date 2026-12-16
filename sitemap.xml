@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ATELIER RK sitemap.xml
+  배포 후 아래 <loc> 의 https://YOUR-DOMAIN.com/ 을 실제 라이브 주소로 바꿔 주세요.
+  (예: GitHub Pages https://<계정>.github.io/atelier-rk/ · 커스텀 도메인 https://atelier-rk.com/)
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://qudfhr203-a11y.github.io/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

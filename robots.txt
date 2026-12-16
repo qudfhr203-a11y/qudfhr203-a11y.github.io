@@ -1,0 +1,10 @@
+# ATELIER RK (아뜰리에 알케이) — robots.txt
+# 모든 검색 크롤러(네이버 Yeti 포함)에게 사이트 전체 공개를 허용합니다.
+
+User-agent: *
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://qudfhr203-a11y.github.io/sitemap.xml
