@@ -88,8 +88,8 @@ atelier-rk-site/
 | # | 브랜드 | 제품 | 가격(USD) | 사진 |
 |---|---|---|---|---|
 | 01 | rom&nd | The Juicy Lasting Tint | 2 pcs $22 / 3 pcs $32 | `product-romand.jpg` |
-| 02 | 3CE | Blur Water Tint | 2 pcs $34 / 3 pcs $50 | `product-3ce.jpg` |
-| 03 | hince | Mood Enhancer Water Liquid Glow | 2 pcs $30 / 3 pcs $45 | `product-hince.jpg` |
+| 02 | 3CE | Shine Reflector | 2 pcs $34 / 3 pcs $50 | `product-3ce.jpg` |
+| 03 | hince | Raw Glow Gel Tint | 2 pcs $30 / 3 pcs $45 | `product-hince.jpg` |
 | 04 | NAKEUP | One Night Lipstick | 2 pcs $35 | `product-nakeup.jpg` |
 | 05 | AMUSE | Jel-Fit Tint · 06 Seoul Girl | Batch 01 & Wishlist — 번들 가격은 폼에서 안내 (가격 미표기) | `product-amuse.jpg` |
 
@@ -104,8 +104,8 @@ atelier-rk-site/
 
 - 브랜드 로고·모델·피드 이미지: `downloads/`의 기존 ATELIER RK 자산(직접 제작/AI 생성 모델, SNS 게시물 커버)
 - `product-romand.jpg`: Glowpick 제품 이미지(rom&nd The Juicy Lasting Tint) — `work/lip-top10/img_raw/romand_gp.jpg`
-- `product-3ce.jpg`: 3CE 글로벌 공식몰 제품 이미지(3CE Blur Water Tint) — `work/site-product-imgs/3ce_test_big.jpg`
-- `product-hince.jpg`: hince 공식몰 제품 이미지(hince Mood Enhancer Water Liquid Glow) — `work/site-product-imgs/hince_official.jpg`
+- `product-3ce.jpg`: 3CE 글로벌 공식몰 제품 이미지(3CE Shine Reflector #Softest) — `work/site-product-imgs/shine_softest.jpg`
+- `product-hince.jpg`: hince 공식 판매처 제품 이미지(hince Raw Glow Gel Tint R002 Raw Rose) — `work/site-product-imgs/hince_in.webp`
 - `product-nakeup.jpg`: `downloads/nakeup-lip-ref.jpg` (NAKEUP One Night Lipstick)
 - `product-amuse.jpg`: AMUSE 공식몰 제품 이미지(AMUSE Jel-Fit Tint) — `work/lip-top10/img_raw/amuse_off.jpg`
 - 푸터에 "브랜드·제품 이미지는 각 소유자에게 권리가 있으며 큐레이션 목적으로만 표시, ATELIER RK는 브랜드와 제휴 관계 아님" 고지를 넣었습니다.
